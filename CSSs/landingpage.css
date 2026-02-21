@@ -1,0 +1,282 @@
+/* Reset */
+* {
+    color: white;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: 0.3s ease;
+}
+
+/* General */
+body {
+  background: #0b0f14;
+  color: #ffffff;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    width: 100%;
+    background-color: #0b0b0c96;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.logo img{
+    background: linear-gradient(135deg, #00c6d8, #007a86);
+    width: 50px;
+    border-radius: 10px;
+}
+
+.logo {
+    display: flex;
+    font-size: 22px;
+    font-weight: bold;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo:hover{
+    scale: 1.1;
+}
+
+.logo p{
+    font-size: 30px;
+}
+
+.navbar nav a {
+    font-weight: bold;
+    margin: 0 15px;
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.3s;
+    font-size: 20px;
+}
+
+.navbar nav a:hover{
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 24px;
+    background: linear-gradient(135deg, #00c6d8, #007a86);
+    color: #000;
+}
+
+
+/* Buttons */
+.btn {
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.primary {
+    background: linear-gradient(135deg, #00c6d8, #007a86);
+    color: #000;
+}
+
+.secondary {
+    background: #1a1f25;
+    color: #fff;
+    border: 1px solid #2a2f36;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    margin-top: 100px;
+    font-size: 78px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #00c2d1;
+}
+
+.hero p {
+    font-size: 25px;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    color: #b0b0b0;
+    line-height: 1.6;
+}
+
+.hero-buttons .btn {
+    margin: 0 10px;
+}
+
+.hero-buttons a{
+    display: inline-block;
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(228, 220, 220);
+}
+
+.scale:hover{
+    scale: 1.2;
+}
+
+/* Offers Section */
+.offers {
+    margin-top: 50px;
+    border-top: 1px solid #2a2f36;
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.offers h4 {
+    display: inline-flex;
+    font-size: 37px;
+    margin: 0px 0 40px;
+    gap: 5px;
+}
+
+.offers h4 p {
+    color: #00c2d1;
+    font-weight: bold;
+}
+
+
+/* Cards */
+.cards {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    justify-content: space-around;
+}
+
+.card {
+    background: #11161c;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: right;
+    padding-top: 50px;
+}
+
+.card i {
+    font-size: 40px;
+    background-color: #007b86a2;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+.card h3 {
+    margin: 30px 0px;
+    font-size: 25px;
+}
+
+.card p {
+    color: #b0b0b0;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.card > div {
+    display: inline-block;
+    margin-top: 15px;
+    color: #00c2d1;
+    text-decoration: none;
+}
+
+.card:hover{
+    background: #11161caf;
+    box-shadow: 0px 0px 4px #00c6d8;
+}
+
+/* == How  We Work ==*/
+.hwork {
+    border-top: 1px solid #2a2f36;
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.hwork h4 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hwork>p {
+    color: #777;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.steps {
+    margin-top: 70px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 100px));
+    justify-content: center;
+    gap: 25px;
+}
+
+.step {
+    display: grid;
+    justify-content: center;
+
+}
+
+.step i {
+    font-size: 80px;
+    color: #00c6d8;
+    text-shadow: 0 0 4px #00c2d1;
+}
+
+.step h3 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+
+.step p {
+    width: 280px;
+    font-size: 15px;
+    text-align: center;
+    color: #777;
+}
+
+/*== ACTION ==*/
+.action {
+    background-color: #007b8669;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.action h1 {
+    font-size: 50px;
+    margin: 30px 0;
+}
+
+.action p {
+    color: #918d8d;
+    font-size: 20px;
+    margin-bottom: 50px ;
+}
+
+.action a {
+    display: inline-block;
+    font-size: 30px;
+    color: wheat;
+}
+
+.action a:hover {
+    scale: 1.1;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #1a1f25;
+}
+
+.footer p {
+    color: #777;
+}

@@ -1,0 +1,83 @@
+:root {
+  --bg: #0b0f14;
+  --panel: #12171e;
+  --border: #1f2630;
+  --muted: #aeb4be;
+  --primary: linear-gradient(135deg, #00c6d8, #007a86);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+  text-decoration: none;
+  color: white;
+  transition: 0.2s ease;
+}
+
+body {
+  background: var(--bg);
+  color: #fff;
+}
+
+/* ===== LAYOUT ===== */
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    background: #0b0f14a4;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    z-index: 1000;
+}
+
+.logo img{
+    background: linear-gradient(135deg, #00c6d8, #007a86);
+    width: 50px;
+    border-radius: 10px;
+}
+
+.logo {
+    display: flex;
+    font-size: 22px;
+    font-weight: bold;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo:hover{
+    scale: 1.1;
+}
+
+.logo p{
+    font-size: 30px;
+}
+
+.navbar nav a {
+    font-weight: bold;
+    margin: 0 15px;
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.3s;
+    font-size: 20px;
+}
+
+.navbar nav a:hover{
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 24px;
+    background: linear-gradient(135deg, #00c6d8, #007a86);
+    color: #000;
+}

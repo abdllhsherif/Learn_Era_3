@@ -1,0 +1,147 @@
+/* ===== SIDEBAR ===== */
+.sidebar {
+    position: fixed;
+    height: 90vh;
+    bottom: 0;
+    width: 260px;
+    background: linear-gradient(180deg, #0c1117, #0a0e13);
+    border-right: 1px solid var(--border);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    font-size: 25px;
+    margin: 20px;
+}
+
+.chose {
+    display: block;
+    padding: 12px 14px;
+    margin-bottom: 6px;
+    border-radius: 10px;
+    background: var(--border);
+    margin-bottom: 20px;
+}
+
+.chose h6 {
+    color: rgba(128, 128, 128, 0.6);
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.chose p {
+    font-size: 20px;
+    color: rgba(128, 128, 128, 0.6);
+}
+
+.active {
+    background: #017b865e;
+    border: #00c6d8;
+    box-shadow: 0 0 4px #0065d8;
+    p{
+        font-size: 15px;
+        color: #fff;
+    }
+    h6{
+        color: var(--muted);
+    }
+}
+
+/* ===== SIDEBAR R ===== */
+.sidebarR {
+    position: fixed;
+    height: 90vh;
+    bottom: 0;
+    right: 0;
+    width: 260px;
+    background: linear-gradient(180deg, #0c1117, #0a0e13);
+    border-left: 1px solid var(--border);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.header{
+    display: grid;
+    justify-items:center ;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+    max-width: 620px;
+    color: var(--muted);
+    line-height: 1.6;
+    margin-bottom: 50px;
+}
+
+/* ===== CARDS ===== */
+
+.card {
+    direction: rtl;
+    margin: 100px 300px 0 300px ;
+    background: linear-gradient(180deg, #141b23, #10161d);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    width: 100%;
+    height: fit-content;
+}
+
+
+/* ===== OPTIONS ===== */
+
+.options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    justify-content: space-around;
+}
+
+.a {
+    display: grid;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #1f2630;
+    background: #0f141b;
+    justify-content: center;
+}
+
+.a img {
+    width: 100%;
+    margin-bottom: 30px;
+    border-radius: 15px;
+}
+
+.a p {
+    width: 100%;
+    padding: 10px 15px;
+    background-color: #0065d8;
+    border-radius: 12px;
+    font-size: 15px;
+    text-align: center;
+}
+
+.a:hover {
+    border: 2px solid #00c6d8;
+    box-shadow: 0 0 0 1px rgba(0,198,216,.4);
+    scale: 1.05;
+}
+
+.soon {
+    border: 1px solid red;
+    p{
+        background-color: var(--muted);
+    }
+}
+.soon:hover {
+    scale: 1;
+    border: 1px solid red;
+    box-shadow: none;
+}
